@@ -1,0 +1,25 @@
+{
+  "name": "cloud-storage-lib",
+  "version": "0.1.0",
+  "description": "Provider-independent, reusable cloud file storage library (POC).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test:mock": "node --experimental-strip-types test-mock.ts",
+    "auth:onedrive": "node --env-file=.env --experimental-strip-types scripts/onedrive-auth.ts",
+    "test:onedrive": "node --env-file=.env --experimental-strip-types test-onedrive.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}

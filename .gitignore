@@ -1,0 +1,20 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Secrets & environment files (never commit real values)
+.env
+.env.local
+.env.*.local
+
+# Token files & local storage
+.tokens/
+*.token
+*.tokens.json
+mock-storage/
+uploads/
+
+# Logs & OS junk
+*.log
+.DS_Store
+Thumbs.db
