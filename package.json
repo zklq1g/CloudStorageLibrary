@@ -13,6 +13,7 @@
   },
   "scripts": {
     "build": "tsc",
+    "prepare": "npm run build",
     "typecheck": "tsc --noEmit",
     "test:mock": "node --experimental-strip-types test-mock.ts",
     "auth:onedrive": "node --env-file=.env --experimental-strip-types scripts/onedrive-auth.ts",
